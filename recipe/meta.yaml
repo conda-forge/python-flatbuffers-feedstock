@@ -1,14 +1,14 @@
 {% set name = "python-flatbuffers" %}
 {% set pypi_name = "flatbuffers" %}
-{% set version = "25.12.19" %}
+{% set version = "26.12.11" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://github.com/google/flatbuffers/archive/v{{ version }}.tar.gz 
-  sha256: f81c3162b1046fe8b84b9a0dbdd383e24fdbcf88583b9cb6028f90d04d90696a
+  url: https://github.com/google/flatbuffers/archive/v{{ version }}.tar.gz
+  sha256: e08a67d118193cde575ad720f8c153984cfa2309971343cf7196612e689cb301
 
 build:
   number: 0
